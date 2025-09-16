@@ -32,7 +32,7 @@ const PrivacyFooter = () => {
   ];
 
   return (
-    <footer className="py-24 bg-background">
+    <footer id="privacy-section" className="py-24 bg-background">
       <div className="container mx-auto px-6">
         {/* Privacy Section */}
         <div className="max-w-6xl mx-auto mb-16">

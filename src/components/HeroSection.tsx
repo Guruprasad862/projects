@@ -6,7 +6,7 @@ import InteractiveDemo from "./InteractiveDemo";
 
 const HeroSection = () => {
   return (
-    <section className="min-h-screen relative overflow-hidden gradient-healing">
+    <section className="min-h-screen relative overflow-hidden gradient-healing pt-16">
       {/* Background Image */}
       <div className="absolute inset-0 opacity-30">
         <img 
