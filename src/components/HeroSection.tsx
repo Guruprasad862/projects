@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ArrowRight, Heart, Shield, Sparkles } from "lucide-react";
 import heroImage from "@/assets/hero-image.jpg";
+import InteractiveDemo from "./InteractiveDemo";
 
 const HeroSection = () => {
   return (
@@ -57,11 +58,24 @@ const HeroSection = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="hero-button transition-bounce shadow-glow">
+            <Button 
+              size="lg" 
+              className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft hover:shadow-glow transition-smooth"
+              onClick={() => {
+                document.getElementById('journal-section')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
               Start Your Journey
               <ArrowRight className="w-5 h-5 ml-2" />
             </Button>
-            <Button variant="outline" size="lg" className="healing-outline">
+            <Button 
+              variant="outline" 
+              size="lg" 
+              className="border-2 border-primary/30 bg-transparent text-primary hover:bg-primary/10 hover:border-primary/60 transition-smooth"
+              onClick={() => {
+                document.getElementById('features-section')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
               Learn More
             </Button>
           </div>
@@ -92,6 +106,11 @@ const HeroSection = () => {
             <h3 className="font-semibold text-lg mb-2">Complete Privacy</h3>
             <p className="text-muted-foreground">Your data is encrypted end-to-end and anonymized. Your mental health journey stays private.</p>
           </Card>
+        </div>
+
+        {/* Interactive Demo */}
+        <div className="mt-20">
+          <InteractiveDemo />
         </div>
       </div>
     </section>

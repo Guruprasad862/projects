@@ -86,11 +86,24 @@ const PrivacyFooter = () => {
                 manage stress, and achieve better mental wellness during their academic journey.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" className="hero-button shadow-glow">
+                <Button 
+                  size="lg" 
+                  className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft hover:shadow-glow transition-smooth"
+                  onClick={() => {
+                    document.getElementById('journal-section')?.scrollIntoView({ behavior: 'smooth' });
+                  }}
+                >
                   Get Started Today
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
-                <Button variant="outline" size="lg" className="healing-outline">
+                <Button 
+                  variant="outline" 
+                  size="lg" 
+                  className="border-2 border-primary/30 bg-transparent text-primary hover:bg-primary/10 hover:border-primary/60 transition-smooth"
+                  onClick={() => {
+                    alert('Privacy Policy: All data is end-to-end encrypted and anonymized. Your mental health data never leaves your control. Full documentation available with backend integration!');
+                  }}
+                >
                   Learn More About Privacy
                 </Button>
               </div>
@@ -113,13 +126,28 @@ const PrivacyFooter = () => {
             </div>
 
             <div className="flex gap-4">
-              <Button variant="ghost" size="icon" className="healing-ghost">
+              <Button 
+                variant="ghost" 
+                size="icon" 
+                className="hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth"
+                onClick={() => window.open('https://github.com', '_blank')}
+              >
                 <Github className="w-5 h-5" />
               </Button>
-              <Button variant="ghost" size="icon" className="healing-ghost">
+              <Button 
+                variant="ghost" 
+                size="icon" 
+                className="hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth"
+                onClick={() => window.open('mailto:support@mindfulmentor.ai', '_blank')}
+              >
                 <Mail className="w-5 h-5" />
               </Button>
-              <Button variant="ghost" size="icon" className="healing-ghost">
+              <Button 
+                variant="ghost" 
+                size="icon" 
+                className="hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth"
+                onClick={() => alert('Visit our website for more mental health resources!')}
+              >
                 <Globe className="w-5 h-5" />
               </Button>
             </div>

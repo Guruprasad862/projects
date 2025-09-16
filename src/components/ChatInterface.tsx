@@ -96,7 +96,7 @@ const ChatInterface = () => {
   ];
 
   return (
-    <section className="py-24 bg-muted/30">
+    <section id="chat-section" className="py-24 bg-muted/30">
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto">
           {/* Header */}
@@ -184,7 +184,7 @@ const ChatInterface = () => {
                     <Button 
                       onClick={handleSendMessage}
                       disabled={!currentMessage.trim() || isTyping}
-                      className="hero-button"
+                      className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft hover:shadow-glow transition-smooth disabled:opacity-50"
                     >
                       <Send className="w-4 h-4" />
                     </Button>
@@ -203,7 +203,7 @@ const ChatInterface = () => {
                       key={index}
                       variant="ghost"
                       size="sm"
-                      className="w-full text-left justify-start h-auto p-3 healing-ghost text-wrap"
+                      className="w-full text-left justify-start h-auto p-3 hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth text-wrap"
                       onClick={() => setCurrentMessage(prompt)}
                     >
                       {prompt}

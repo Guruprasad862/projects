@@ -196,25 +196,4 @@
     0%, 100% { opacity: 1; }
     50% { opacity: 0.7; }
   }
-
-  /* Beautiful Button Variants */
-  .hero-button {
-    @apply bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft hover:shadow-glow transition-smooth;
-  }
-
-  .healing-outline {
-    @apply border-2 border-primary/30 bg-transparent text-primary hover:bg-primary/10 hover:border-primary/60 transition-smooth;
-  }
-
-  .healing-ghost {
-    @apply hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth;
-  }
-
-  .healing-badge {
-    @apply bg-primary/10 text-primary hover:bg-primary/20 transition-smooth;
-  }
-
-  .healing-outline-badge {
-    @apply border-primary/30 text-primary hover:bg-primary/5 transition-smooth;
-  }
 }

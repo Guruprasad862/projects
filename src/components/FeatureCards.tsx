@@ -34,7 +34,7 @@ const FeatureCards = () => {
   ];
 
   return (
-    <section className="py-24 bg-muted/30">
+    <section id="features-section" className="py-24 bg-muted/30">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 border border-accent/20 mb-6">
@@ -86,7 +86,19 @@ const FeatureCards = () => {
               </ul>
 
               {/* CTA */}
-              <Button variant="ghost" className="group/btn w-full justify-between healing-ghost">
+              <Button 
+                variant="ghost" 
+                className="group/btn w-full justify-between hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth"
+                onClick={() => {
+                  if (feature.title === 'Smart Journaling') {
+                    document.getElementById('journal-section')?.scrollIntoView({ behavior: 'smooth' });
+                  } else if (feature.title === 'AI Companion Chat') {
+                    document.getElementById('chat-section')?.scrollIntoView({ behavior: 'smooth' });
+                  } else {
+                    alert(`${feature.title} feature demo - Full functionality available with backend!`);
+                  }
+                }}
+              >
                 Try {feature.title}
                 <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-smooth" />
               </Button>
@@ -96,7 +108,13 @@ const FeatureCards = () => {
 
         {/* Call to Action */}
         <div className="text-center mt-16">
-          <Button size="lg" className="hero-button shadow-glow">
+          <Button 
+            size="lg" 
+            className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft hover:shadow-glow transition-smooth"
+            onClick={() => {
+              document.getElementById('journal-section')?.scrollIntoView({ behavior: 'smooth' });
+            }}
+          >
             Start Your Mental Health Journey
             <ArrowRight className="w-5 h-5 ml-2" />
           </Button>

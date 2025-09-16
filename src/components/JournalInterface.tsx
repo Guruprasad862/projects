@@ -40,7 +40,7 @@ const JournalInterface = () => {
   ];
 
   return (
-    <section className="py-24 bg-background">
+    <section id="journal-section" className="py-24 bg-background">
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto">
           {/* Header */}
@@ -113,7 +113,7 @@ const JournalInterface = () => {
                     <Button 
                       onClick={handleSubmit}
                       disabled={!entry.trim()}
-                      className="hero-button"
+                      className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft hover:shadow-glow transition-smooth disabled:opacity-50"
                     >
                       <Send className="w-4 h-4 mr-2" />
                       Analyze Entry
@@ -151,13 +151,28 @@ const JournalInterface = () => {
               <Card className="p-6 gradient-card shadow-card border-0">
                 <h3 className="font-semibold mb-4">Quick Actions</h3>
                 <div className="space-y-3">
-                  <Button variant="ghost" size="sm" className="w-full justify-start healing-ghost">
+                  <Button 
+                    variant="ghost" 
+                    size="sm" 
+                    className="w-full justify-start hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth"
+                    onClick={() => alert('🧘 Starting 5-minute guided meditation... (Feature available with full backend)')}
+                  >
                     🧘 5-minute meditation
                   </Button>
-                  <Button variant="ghost" size="sm" className="w-full justify-start healing-ghost">
+                  <Button 
+                    variant="ghost" 
+                    size="sm" 
+                    className="w-full justify-start hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth"
+                    onClick={() => alert('🌱 Opening gratitude practice... (Feature available with full backend)')}
+                  >
                     🌱 Gratitude practice
                   </Button>
-                  <Button variant="ghost" size="sm" className="w-full justify-start healing-ghost">
+                  <Button 
+                    variant="ghost" 
+                    size="sm" 
+                    className="w-full justify-start hover:bg-primary/10 text-muted-foreground hover:text-primary transition-smooth"
+                    onClick={() => alert('🎵 Playing calming sounds... (Feature available with full backend)')}
+                  >
                     🎵 Calming sounds
                   </Button>
                 </div>
